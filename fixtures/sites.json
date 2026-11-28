@@ -1,0 +1,38 @@
+{
+  "routes": [
+    {
+      "group": "care-2",
+      "instrument": "sim-a",
+      "local": "lab/a",
+      "side": "north",
+      "external": "instruments/station"
+    },
+    {
+      "group": "care-2",
+      "instrument": "sim-a",
+      "local": "lab/a",
+      "side": "annex",
+      "external": "instruments/station"
+    }
+  ],
+  "readings": {
+    "north": {
+      "session": 38,
+      "drop_pending": false,
+      "remove_retained": false,
+      "retained_sequence": 23
+    },
+    "annex": {
+      "session": 12,
+      "drop_pending": true,
+      "remove_retained": true,
+      "retained_sequence": 23
+    }
+  },
+  "instruments": {
+    "sim-a": {
+      "origin": "internal",
+      "group": "care-2"
+    }
+  }
+}

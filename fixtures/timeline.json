@@ -1,0 +1,198 @@
+[
+  {
+    "kind": "authority",
+    "seen": 0,
+    "when": 0,
+    "group": "care-2",
+    "side": "north",
+    "first": 20,
+    "last": 27,
+    "allow": true
+  },
+  {
+    "kind": "authority",
+    "seen": 0,
+    "when": 0,
+    "group": "care-2",
+    "side": "annex",
+    "first": 20,
+    "last": 41,
+    "allow": true
+  },
+  {
+    "kind": "connect",
+    "seen": 1,
+    "when": 1,
+    "side": "internal",
+    "connection": "src-1",
+    "session": 2,
+    "resumed": false
+  },
+  {
+    "kind": "connect",
+    "seen": 1,
+    "when": 1,
+    "side": "north",
+    "connection": "n1",
+    "session": 38,
+    "resumed": false
+  },
+  {
+    "kind": "connect",
+    "seen": 1,
+    "when": 1,
+    "side": "annex",
+    "connection": "a1",
+    "session": 12,
+    "resumed": false
+  },
+  {
+    "kind": "frame",
+    "seen": 2,
+    "when": 2,
+    "side": "internal",
+    "connection": "src-1",
+    "session": 2,
+    "frame": {
+      "type": "PUBLISH",
+      "packet": 74,
+      "instrument": "sim-a",
+      "topic": "lab/a",
+      "topic_alias": 3,
+      "sequence": 24,
+      "value": 41,
+      "retained": true
+    }
+  },
+  {
+    "kind": "frame",
+    "seen": 3,
+    "when": 3,
+    "side": "internal",
+    "connection": "src-1",
+    "session": 2,
+    "frame": {
+      "type": "PUBREL",
+      "packet": 74
+    }
+  },
+  {
+    "kind": "frame",
+    "seen": 4,
+    "when": 4,
+    "side": "north",
+    "connection": "n1",
+    "session": 38,
+    "frame": {
+      "type": "PUBREC",
+      "packet": 21
+    }
+  },
+  {
+    "kind": "frame",
+    "seen": 4,
+    "when": 4,
+    "side": "annex",
+    "connection": "a1",
+    "session": 12,
+    "frame": {
+      "type": "PUBREC",
+      "packet": 21
+    }
+  },
+  {
+    "kind": "disconnect",
+    "seen": 5,
+    "when": 5,
+    "side": "north",
+    "connection": "n1",
+    "session": 38
+  },
+  {
+    "kind": "authority",
+    "seen": 6,
+    "when": 6,
+    "group": "care-2",
+    "side": "north",
+    "first": 20,
+    "last": 27,
+    "allow": false
+  },
+  {
+    "kind": "frame",
+    "seen": 7,
+    "when": 7,
+    "side": "internal",
+    "connection": "src-1",
+    "session": 2,
+    "frame": {
+      "type": "PUBLISH",
+      "packet": 75,
+      "instrument": "sim-a",
+      "topic_alias": 3,
+      "sequence": 25,
+      "value": 40,
+      "retained": false
+    }
+  },
+  {
+    "kind": "frame",
+    "seen": 8,
+    "when": 8,
+    "side": "internal",
+    "connection": "src-1",
+    "session": 2,
+    "frame": {
+      "type": "PUBREL",
+      "packet": 75
+    }
+  },
+  {
+    "kind": "connect",
+    "seen": 9,
+    "when": 9,
+    "side": "north",
+    "connection": "n2",
+    "session": 38,
+    "resumed": true
+  },
+  {
+    "kind": "frame",
+    "seen": 10,
+    "when": 4,
+    "side": "north",
+    "connection": "n1",
+    "session": 38,
+    "frame": {
+      "type": "PUBCOMP",
+      "packet": 21
+    }
+  },
+  {
+    "kind": "forget",
+    "seen": 12,
+    "when": 12,
+    "side": "north",
+    "session": 38,
+    "cleared": false
+  },
+  {
+    "kind": "connect",
+    "seen": 15,
+    "when": 15,
+    "side": "north",
+    "connection": "n3",
+    "session": 39,
+    "resumed": false
+  },
+  {
+    "kind": "authority",
+    "seen": 16,
+    "when": 16,
+    "group": "care-2",
+    "side": "north",
+    "first": 28,
+    "last": 48,
+    "allow": true
+  }
+]
